@@ -1,0 +1,32 @@
+/* Section héros */
+.hero {
+  background-image: url(images/img13.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  position: relative;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.5); /* léger overlay pour texte */
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* Bouton héros */
+.hero .btn-primary {
+  background-color: #ff6b6b;
+  border: none;
+}
+
+/* Card Destinations */
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Footer */
+footer a {
+  font-size: 1.2rem;
+  text-decoration: none;
+}
